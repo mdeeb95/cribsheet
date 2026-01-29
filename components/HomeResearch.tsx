@@ -62,7 +62,7 @@ const HomeResearch: React.FC = () => {
                 Execute
             </button>
         </div>
-        {error && <p className="text-red-500 mt-4 font-bold">> {error}</p>}
+        {error && <p className="text-red-500 mt-4 font-bold">&gt; {error}</p>}
       </div>
 
       {/* RESULTS TERMINAL */}
