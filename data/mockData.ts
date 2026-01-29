@@ -1,0 +1,135 @@
+
+import { MockProperty } from '../types';
+
+export const ATLANTA_PROPERTIES: MockProperty[] = [
+  {
+    id: '1',
+    address: '892 Virginia Ave NE, Atlanta, GA 30306',
+    price: 850000,
+    beds: 3,
+    baths: 2,
+    sqft: 1850,
+    hoa: 0,
+    taxRate: 1.15,
+    yearBuilt: 1925,
+    image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 45, y: 35 } // Virginia Highland
+  },
+  {
+    id: '2',
+    address: '1200 Ponce De Leon Ave NE, Atlanta, GA 30306',
+    price: 425000,
+    beds: 2,
+    baths: 2,
+    sqft: 1100,
+    hoa: 450,
+    taxRate: 1.2,
+    yearBuilt: 1998,
+    image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 48, y: 45 } // Poncey-Highland Condo
+  },
+  {
+    id: '3',
+    address: '345 Grant St SE, Atlanta, GA 30312',
+    price: 675000,
+    beds: 4,
+    baths: 3,
+    sqft: 2400,
+    hoa: 50,
+    taxRate: 1.05,
+    yearBuilt: 2015,
+    image: 'https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 55, y: 65 } // Grant Park
+  },
+  {
+    id: '4',
+    address: '2200 Peachtree Rd NW, Atlanta, GA 30309',
+    price: 315000,
+    beds: 1,
+    baths: 1,
+    sqft: 850,
+    hoa: 620,
+    taxRate: 1.25,
+    yearBuilt: 1985,
+    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 35, y: 25 } // Buckhead/South
+  },
+  {
+    id: '5',
+    address: '567 Edgewood Ave SE, Atlanta, GA 30312',
+    price: 550000,
+    beds: 3,
+    baths: 2.5,
+    sqft: 1900,
+    hoa: 0,
+    taxRate: 1.1,
+    yearBuilt: 2005,
+    image: 'https://images.unsplash.com/photo-1600596542815-22b4899975d6?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 52, y: 55 } // O4W
+  },
+  {
+    id: '6',
+    address: '1500 Marietta Blvd NW, Atlanta, GA 30318',
+    price: 495000,
+    beds: 3,
+    baths: 2,
+    sqft: 1600,
+    hoa: 150,
+    taxRate: 1.1,
+    yearBuilt: 2020,
+    image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b91d?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 25, y: 40 } // Westside
+  },
+  {
+    id: '7',
+    address: '88 W Paces Ferry Rd NW, Atlanta, GA 30305',
+    price: 2100000,
+    beds: 5,
+    baths: 5.5,
+    sqft: 5200,
+    hoa: 250,
+    taxRate: 1.18,
+    yearBuilt: 2018,
+    image: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 30, y: 10 } // Buckhead
+  },
+  {
+    id: '8',
+    address: '950 West Peachtree St NW, Atlanta, GA 30309',
+    price: 385000,
+    beds: 1,
+    baths: 1.5,
+    sqft: 950,
+    hoa: 380,
+    taxRate: 1.22,
+    yearBuilt: 2010,
+    image: 'https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 42, y: 38 } // Midtown
+  },
+  {
+    id: '9',
+    address: '400 Northside Dr, Atlanta, GA 30318',
+    price: 320000,
+    beds: 2,
+    baths: 1,
+    sqft: 1000,
+    hoa: 0,
+    taxRate: 1.08,
+    yearBuilt: 1960,
+    image: 'https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 38, y: 50 } // Vine City
+  },
+  {
+    id: '10',
+    address: '777 Memorial Dr SE, Atlanta, GA 30316',
+    price: 580000,
+    beds: 2,
+    baths: 2,
+    sqft: 1350,
+    hoa: 325,
+    taxRate: 1.15,
+    yearBuilt: 2019,
+    image: 'https://images.unsplash.com/photo-1512915922686-57c11dde9b6b?auto=format&fit=crop&q=80&w=800',
+    coordinates: { x: 60, y: 60 } // Reynoldsstown
+  }
+];
